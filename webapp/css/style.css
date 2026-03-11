@@ -1,0 +1,307 @@
+/* Page background */
+.employeePage{
+    background:#f6f8fb;
+}
+
+/* Header bar */
+.headerBar{
+    background:#ffffff !important;
+    border-bottom:1px solid #e6e9ef;
+}
+
+/* Main title */
+.pageTitle{
+    font-size:28px !important;
+    font-weight:700 !important;
+    color:#1f2933 !important;
+}
+
+/* Create employee button (dark like screenshot) */
+.createEmployeeBtn .sapMBtnInner{
+    background:#111111 !important;
+    color:white !important;
+    border-radius:6px !important;
+    border:none !important;
+    font-weight:600;
+    padding:0 18px;
+}
+
+/* Button hover */
+.createEmployeeBtn .sapMBtnInner:hover{
+    background:#2a2a2a !important;
+}
+
+/* Table container (card look) */
+/* Table container centered with smaller width */
+.employeePage .employeeTable{
+    width:85% !important;
+    margin:40px auto !important;
+    background:white;
+    border-radius:10px;
+    border:1px solid #e6e9ef;
+    box-shadow:0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Table toolbar */
+.tableToolbar{
+    background:white !important;
+    border-bottom:1px solid #e6e9ef;
+}
+
+/* Employee list title */
+.tableTitle{
+    font-size:18px !important;
+    font-weight:600 !important;
+    color:#131e29;
+}
+
+/* Table header */
+.employeeTable .sapMColumnHeader{
+    background:#f9fafb !important;
+    font-weight:600;
+    color:#4b5563;
+}
+
+/* Table rows */
+.employeeTable .sapMListTblRow{
+    border-bottom:1px solid #f0f2f5;
+}
+
+/* Row hover like SaaS dashboards */
+.employeeTable .sapMListTblRow:hover{
+    background:#f3f4f6 !important;
+}
+
+/* Table text */
+.employeeTable .sapMText{
+    color:#374151;
+    font-size:14px;
+}
+
+
+/* Top toolbar layout */
+.topToolbar{
+    background:white;
+    border-bottom:1px solid #e6e9ef;
+    padding:10px 20px;
+}
+
+/* Center title */
+.centerTitle{
+    font-size:26px !important;
+    font-weight:700 !important;
+    text-align:center;
+}
+
+/* Search styling */
+.searchField{
+    max-width:250px;
+}
+
+/* Create button */
+.createEmployeeBtn .sapMBtnInner{
+    background:#111 !important;
+    color:white !important;
+    border-radius:6px;
+}
+/* Page background */
+.employeePage{
+    background:#f6f8fb;
+}
+
+/* Center the table card */
+.employeeTable{
+    width:65% !important;
+    margin:40px auto !important;
+    background:white;
+    border-radius:12px;
+    border:1px solid #e6e9ef;
+    box-shadow:0 4px 12px rgba(0,0,0,0.04);
+    overflow:hidden;
+}
+
+/* Toolbar above table */
+.tableToolbar{
+    background:white !important;
+    border-bottom:1px solid #e6e9ef;
+    padding:10px 16px;
+}
+
+/* Employee List title */
+.tableTitle{
+    font-size:18px !important;
+    font-weight:600 !important;
+    color:#111827;
+}
+
+/* Table header */
+.employeeTable .sapMColumnHeader{
+    background:#f9fafb !important;
+    border-bottom:1px solid #e6e9ef;
+}
+
+/* Header text */
+.employeeTable .sapMColumnHeader .sapMText{
+    font-weight:900;
+    opacity: .6;
+    color:#4b5563;
+    letter-spacing: 1px;
+    font-size: 12px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+/* Row style */
+.employeeTable .sapMListTblRow{
+    height:56px;
+    border-bottom:1px solid #f1f3f6;
+}
+
+/* Row hover effect */
+.employeeTable .sapMListTblRow:hover{
+    background:#f3f4f6 !important;
+    transition:background 0.15s ease;
+}
+
+/* Cell text */
+.employeeTable .sapMText{
+    font-size:14px;
+    color:#374151;
+}
+
+/* Padding inside cells */
+.employeeTable .sapMListTblCell{
+    padding:14px 16px;
+}
+
+/* Search field container */
+.searchField{
+    width:260px;
+}
+
+/* Input box */
+.searchField .sapMSFF{
+    background:white;
+    border:1px solid #e6e9ef;
+    border-radius:8px;
+    padding:4px 10px;
+    box-shadow:0 1px 3px rgba(0,0,0,0.04);
+}
+
+/* Input text */
+.searchField .sapMSFI{
+    font-size:14px;
+    color:#374151;
+}
+
+/* Placeholder text */
+.searchField input::placeholder{
+    color:#9ca3af;
+}
+
+/* Hover effect */
+.searchField .sapMSFF:hover{
+    border-color:#cfd6e0;
+}
+
+/* Focus effect */
+.searchField .sapMSFF:focus-within{
+    border-color:#6366f1;
+    box-shadow:0 0 0 2px rgba(99,102,241,0.15);
+}
+
+/* Toolbar container holding search + button */
+.topToolbar{
+    height:auto !important;
+    min-height:64px !important;
+    padding:12px 24px !important;
+    background:white !important;
+    border-bottom:1px solid #e6e9ef;
+
+    display:flex;
+    align-items:center;
+}
+
+/* Override SAPUI5 toolbar height restriction */
+.topToolbar.sapMTB{
+    height:auto !important;
+}
+
+/* Space elements properly */
+.topToolbar .sapMBarChild{
+    display:flex;
+    align-items:center;
+}
+
+/* Search on left */
+.searchField{
+    width:260px;
+}
+
+/* Create button spacing */
+.createEmployeeBtn{
+    margin-left:auto;
+}
+/* Search container */
+.searchField{
+    width:auto !important;
+}
+
+/* Override UI5 searchfield wrapper */
+.searchField .sapMSF{
+    width:280px !important;
+}
+
+/* Input wrapper */
+.searchField .sapMSFF{
+    height:42px !important;
+    border-radius:8px !important;
+    border:1px solid #e6e9ef !important;
+    background:white !important;
+    padding:0 12px !important;
+    box-shadow:0 1px 3px rgba(0,0,0,0.04);
+}
+
+/* Actual input field */
+.searchField .sapMSFI{
+    height:42px !important;
+    font-size:14px;
+}
+
+/* Search icon alignment */
+.searchField .sapMSFS{
+    line-height:42px !important;
+}
+
+/* Create Employee button container */
+.createEmployeeBtn{
+    margin-left:auto;
+}
+
+/* Button style */
+.createEmployeeBtn .sapMBtnInner{
+    background:#111111 !important;
+    color:white !important;
+    border-radius:8px !important;
+    border:none !important;
+    height:42px !important;
+    padding:0 18px !important;
+    font-weight:600;
+    font-size:14px;
+    box-shadow:0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* Button hover */
+.createEmployeeBtn .sapMBtnInner:hover{
+    background:#2a2a2a !important;
+}
+
+/* Button active */
+.createEmployeeBtn .sapMBtnInner:active{
+    background:#000000 !important;
+}
+
+/* Button text alignment */
+.createEmployeeBtn .sapMBtnContent{
+    line-height:42px !important;
+}
